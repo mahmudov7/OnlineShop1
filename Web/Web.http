@@ -1,0 +1,45 @@
+@Web_HostAddress = http://localhost:5055
+
+### Categories
+GET {{Web_HostAddress}}/api/Categories
+Accept: application/json
+
+###
+POST {{Web_HostAddress}}/api/Categories
+Content-Type: application/json
+
+{ "name": "Phones" }
+
+###
+GET {{Web_HostAddress}}/api/Categories/1
+
+###
+PUT {{Web_HostAddress}}/api/Categories
+Content-Type: application/json
+
+{ "id": 1, "name": "Smartphones" }
+
+###
+DELETE {{Web_HostAddress}}/api/Categories/1
+
+### Products
+GET {{Web_HostAddress}}/api/Products
+Accept: application/json
+
+###
+POST {{Web_HostAddress}}/api/Products
+Content-Type: application/json
+
+{ "name": "iPhone", "price": 999.99, "categoryId": 1 }
+
+###
+GET {{Web_HostAddress}}/api/Products/1
+
+###
+PUT {{Web_HostAddress}}/api/Products
+Content-Type: application/json
+
+{ "id": 1, "name": "iPhone 16", "price": 1099.99, "categoryId": 1 }
+
+###
+DELETE {{Web_HostAddress}}/api/Products/1
